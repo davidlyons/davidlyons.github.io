@@ -12,14 +12,14 @@
     "format": "prettier --write \"src/**/*.{js,css,astro}\""
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/mdx": "^8.2.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
-    "@iconify-json/devicon": "^1.2.87",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/devicon": "^1.2.90",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@iconify-json/skill-icons": "^1.2.4",
-    "@iconify-json/vscode-icons": "^1.2.103",
-    "astro": "^7.4.14",
+    "@iconify-json/vscode-icons": "^1.2.105",
+    "astro": "^7.5.0",
     "astro-icon": "^1.2.0",
     "sharp": "^0.35.6",
     "typescript": "^7.0.2"
