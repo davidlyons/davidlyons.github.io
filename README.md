@@ -1,6 +1,6 @@
 # Portfolio v4
 
-![](public/site-thumb.png)
+![](public/david-lyons-dev.png)
 
 Built with
 
